@@ -31,6 +31,36 @@ da error de no hallar la IP.....
 
 solucion :  
 
+aqui esta la SOLUCION ........ hacer el apt update....
+
+porque ...porque el error frecuente es que no halla   la IP  ...entonces hay que hacer un UPDATE...     
+
+desde folder root....no en folder consultas
+
+  ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$    **sudo apt update**
+
+y despues instalar php7.2-xml
+
+ ahora corro el comando que necesito ..php7.2-xml  que es el q	ue corresponde a mi version instalada de PHP
+
+
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ **sudo apt-get install php7.2-xml**
+
+ahora voy a mi proyecto : CONSULTAS  y hago DRUSH
+
+
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~$ cd consultas
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas$ drush
+
+output :
+
+Execute a drush command. Run `drush help [command]` to view command-specific
+help.  Run `drush topic` to read even more documentation.
+
+Global options (see `drush topic core-global-options` for the full list):
+count(): Parameter must be an array or an object that implements     [warning]
+Countable Table.ph
+
 
 
 
