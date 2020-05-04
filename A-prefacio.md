@@ -61,7 +61,9 @@ Global options (see `drush topic core-global-options` for the full list):
 count(): Parameter must be an array or an object that implements     [warning]
 Countable Table.ph
 
+y sigue un largo listado de comandos.
 
+listo  ya está instaladpo Drush 8 .
 
 
 
